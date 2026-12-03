@@ -51,6 +51,10 @@ docker run -d -p 8080:8080 USUARIO/sistema-academico:1.0
 
 El archivo `.github/workflows/docker.yml` instala Node.js, ejecuta pruebas, construye la imagen y la publica en Docker Hub al realizar `push` en `main` o `develop`. Cada imagen recibe el SHA del commit y la etiqueta `latest`.
 
+## Flujo de colaboración
+
+Los cambios de desarrollo se trabajan en la rama `develop` y se proponen mediante un Pull Request hacia `main`. El workflow valida el código y ejecuta las pruebas antes de integrar los cambios.
+
 ## API
 
 - `GET /api/health`
