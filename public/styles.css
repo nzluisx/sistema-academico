@@ -1,0 +1,6 @@
+:root { --primary: #155eef; }
+body { background: #f4f7fb; min-height: 100vh; }
+.navbar { min-height: 64px; }
+.card { border-radius: 12px; }
+.table th { background: #eef4ff; white-space: nowrap; }
+.action-button { border: 0; background: transparent; }

@@ -1,0 +1,15 @@
+{
+  "name": "sistema-academico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema Web de Registro Academico Universitario",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
